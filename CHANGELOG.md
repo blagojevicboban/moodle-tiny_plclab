@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.0.0 - 2026-12-09 (stable)
+- First stable release of Tiny PLCLab (`MATURITY_STABLE`, requires `filter_plclab` 1.0.0).
+- Inserts and edits all 38 PLCLab presets and custom programs including process scenes, hardware wiring boards, HMI
+  operator panels and troubleshooting exercises.
+
 ## 0.8.0 - 2026-12-09 (alpha)
 - Requires filter_plclab 0.8.0: programs inserted by the button include sandbox tag forcing, selective timing trace,
   static ladder diagnostics and find-the-bug troubleshooting exercises.
