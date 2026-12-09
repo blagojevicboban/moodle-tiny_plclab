@@ -25,11 +25,11 @@
 defined('MOODLE_INTERNAL') || die();
 
 $plugin->component    = 'tiny_plclab';
-$plugin->version      = 2026120900;
+$plugin->version      = 2026120901;
 $plugin->requires     = 2024100700; // Moodle 4.5.
 $plugin->supported    = [405, 503];
 $plugin->maturity     = MATURITY_ALPHA;
-$plugin->release      = '0.1.0';
-$plugin->dependencies = ['filter_plclab' => 2026120900];
+$plugin->release      = '0.2.0';
+$plugin->dependencies = ['filter_plclab' => 2026120901];
 $plugin->source       = 'https://github.com/blagojevicboban/moodle-tiny_plclab';
 $plugin->tracker      = 'https://github.com/blagojevicboban/moodle-tiny_plclab/issues';
