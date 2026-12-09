@@ -1,0 +1,40 @@
+<div>
+  <p><strong>Tiny PLCLab: Insert PLC Programs from the Editor</strong></p>
+  <p><em>A TinyMCE button that opens the PLCLab program builder, so teachers choose a preset or write a ladder program and insert it into any page, book, lesson or quiz text.</em></p>
+  <div>
+    <a href="https://github.com/blagojevicboban/moodle-tiny_plclab/actions" target="_blank" rel="noreferrer noopener"><img src="https://github.com/blagojevicboban/moodle-tiny_plclab/actions/workflows/ci.yml/badge.svg" alt="Moodle Plugin CI"></a>
+    <a href="https://moodle.org" target="_blank" rel="noreferrer noopener"><img src="https://img.shields.io/badge/Moodle-4.5%20to%205.3-orange.svg" alt="Moodle 4.5 to 5.3"></a>
+    <a href="https://github.com/blagojevicboban/moodle-tiny_plclab" target="_blank" rel="noreferrer noopener"><img src="https://img.shields.io/badge/License-GPL%20v3-blue.svg" alt="License GPL v3"></a>
+  </div>
+
+  <hr>
+  <p><strong>What's new in 0.1.0</strong></p>
+  <ul>
+    <li><strong>Skeleton:</strong> the toolbar button and the Insert menu item, working with the workspace of filter_plclab. The ladder editor arrives in the next versions.</li>
+  </ul>
+
+  <hr>
+  <p><strong>Core features</strong></p>
+  <ul>
+    <li><strong>Insert and edit:</strong> a toolbar button and an Insert menu item open the PLCLab builder in a dialog; click an embedded program in the editor to reopen and edit it.</li>
+    <li><strong>Student view options:</strong> lock the program so students only operate the inputs, and show or hide the monitor and the timing diagram.</li>
+    <li><strong>Safe storage:</strong> the program is stored as escaped JSON in a data attribute and limited to 64 KB.</li>
+    <li><strong>Languages:</strong> English, Serbian Latin and Serbian Cyrillic.</li>
+  </ul>
+
+  <hr>
+  <p><strong>The PLCLab plugins</strong></p>
+  <p>PLCLab has three plugins that work together. Install the filter first.</p>
+  <ul>
+    <li><strong>PLCLab Viewer (filter_plclab):</strong> the PLC simulator. Runs in the browser; nothing to install on a server.</li>
+    <li><strong>PLCLab for TinyMCE (tiny_plclab):</strong> a TinyMCE button that inserts and edits programs in pages, books, lessons and quiz text. (this plugin)</li>
+    <li><strong>PLCLab program question type (qtype_plclab):</strong> auto-graded PLC programming questions; the PHP server recomputes the grade by running the submitted program.</li>
+  </ul>
+
+  <hr>
+  <p><strong>Requirements and privacy</strong></p>
+  <ul>
+    <li>Moodle 4.5 to 5.3 with the TinyMCE editor, and the PLCLab filter (filter_plclab) installed.</li>
+    <li>The plugin stores no personal data. A capability controls who sees the button.</li>
+  </ul>
+</div>

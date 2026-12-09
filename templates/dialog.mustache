@@ -1,0 +1,42 @@
+{{!
+    This file is part of Moodle - http://moodle.org/
+
+    Moodle is free software: you can redistribute it and/or modify
+    it under the terms of the GNU General Public License as published by
+    the Free Software Foundation, either version 3 of the License, or
+    (at your option) any later version.
+
+    Moodle is distributed in the hope that it will be useful,
+    but WITHOUT ANY WARRANTY; without even the implied warranty of
+    MERCHANTABILITY or FITNESS FOR A PARTICULAR PURPOSE.  See the
+    GNU General Public License for more details.
+
+    You should have received a copy of the GNU General Public License
+    along with Moodle.  If not, see <http://www.gnu.org/licenses/>.
+}}
+{{!
+    @template tiny_plclab/dialog
+
+    Modal body of the PLCLab program builder inside TinyMCE.
+
+    Example context (json):
+    {
+        "readonlylabel": "Lock program editing for students (inputs only)",
+        "readonlychecked": false,
+        "analyzerlabel": "Show the monitor and the timing diagram to students",
+        "analyzerchecked": true,
+        "workspacearia": "PLCLab interactive program builder workspace"
+    }
+}}
+<div class="tiny-plclab-dialog">
+    <div class="alert alert-danger d-none tiny-plclab-error" role="alert"></div>
+    <div class="mb-2 form-check">
+        <input type="checkbox" class="form-check-input" id="tiny-plclab-readonly"{{#readonlychecked}} checked{{/readonlychecked}}>
+        <label class="form-check-label" for="tiny-plclab-readonly">{{readonlylabel}}</label>
+    </div>
+    <div class="mb-2 form-check">
+        <input type="checkbox" class="form-check-input" id="tiny-plclab-analyzer"{{#analyzerchecked}} checked{{/analyzerchecked}}>
+        <label class="form-check-label" for="tiny-plclab-analyzer">{{analyzerlabel}}</label>
+    </div>
+    <div class="tiny-plclab-builder-mount" role="region" aria-label="{{workspacearia}}"></div>
+</div>
