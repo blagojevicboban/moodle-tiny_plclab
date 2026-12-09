@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.8.0 - 2026-12-09 (alpha)
+- Requires filter_plclab 0.8.0: programs inserted by the button include sandbox tag forcing, selective timing trace,
+  static ladder diagnostics and find-the-bug troubleshooting exercises.
+
 ## 0.7.0 - 2026-12-09 (alpha)
 - Requires filter_plclab 0.7.0: programs inserted by the button can include an HMI operator panel (buttons, lamps,
   numeric displays, analogue gauges and bar meters) working alongside process scenes.
