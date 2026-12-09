@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.5.0 - 2026-12-09 (alpha)
+- Requires filter_plclab 0.5.0: programs inserted by the button can include animated process scenes (tank, car park,
+  traffic light, box packing, garage door, chamber heater, and two-stage conveyor belt).
+
 ## 0.4.0 - 2026-12-10 (alpha)
 - Requires filter_plclab 0.4.0: programs inserted by the button can use comparisons, arithmetic, MOV and SCALE and
   analogue inputs.
