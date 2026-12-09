@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.3.0 - 2026-12-09 (alpha)
+- Requires filter_plclab 0.3.0: programs inserted by the button can use timers and counters and show the timing
+  diagram.
+
 ## 0.2.0 - 2026-12-09 (alpha)
 - Requires filter_plclab 0.2.0: programs inserted by the button are now run and edited in the ladder editor.
 
