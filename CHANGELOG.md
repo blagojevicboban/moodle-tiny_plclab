@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.6.0 - 2026-12-09 (alpha)
+- Requires filter_plclab 0.6.0: programs inserted by the button can include interactive hardware wiring schematics
+  (power, buttons, PNP/NPN sensors, relay/transistor outputs, 0-10 V and 4-20 mA analogue sensors).
+
 ## 0.5.0 - 2026-12-09 (alpha)
 - Requires filter_plclab 0.5.0: programs inserted by the button can include animated process scenes (tank, car park,
   traffic light, box packing, garage door, chamber heater, and two-stage conveyor belt).
