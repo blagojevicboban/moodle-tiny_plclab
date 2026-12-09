@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.4.0 - 2026-12-10 (alpha)
+- Requires filter_plclab 0.4.0: programs inserted by the button can use comparisons, arithmetic, MOV and SCALE and
+  analogue inputs.
+
 ## 0.3.0 - 2026-12-09 (alpha)
 - Requires filter_plclab 0.3.0: programs inserted by the button can use timers and counters and show the timing
   diagram.
