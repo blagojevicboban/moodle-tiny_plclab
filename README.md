@@ -1,5 +1,7 @@
 # moodle-tiny_plclab
 
+**Website:** [PLCLab on CodeLab Edu](https://codelabedu.com/plc-ladder-moodle) · [playground](https://codelabedu.com/play-plclab) · [free question packs](https://codelabedu.com/packs)
+
 TinyMCE plugin of the PLCLab family (programmable logic controller simulator for Moodle). It opens the PLCLab builder
 in a modal dialog so teachers can pick any of the 38 built-in exercises (ladder logic, timers, counters, word
 arithmetic, process scenes, hardware wiring, HMI panels, troubleshooting) or write a custom program and embed it into
