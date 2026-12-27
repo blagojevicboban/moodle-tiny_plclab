@@ -25,6 +25,8 @@
         "readonlychecked": false,
         "analyzerlabel": "Show the monitor and the timing diagram to students",
         "analyzerchecked": true,
+        "presetslabel": "Show the built-in exercise menu to students",
+        "presetschecked": false,
         "workspacearia": "PLCLab interactive program builder workspace"
     }
 }}
@@ -37,6 +39,10 @@
     <div class="mb-2 form-check">
         <input type="checkbox" class="form-check-input" id="tiny-plclab-analyzer"{{#analyzerchecked}} checked{{/analyzerchecked}}>
         <label class="form-check-label" for="tiny-plclab-analyzer">{{analyzerlabel}}</label>
+    </div>
+    <div class="mb-2 form-check">
+        <input type="checkbox" class="form-check-input" id="tiny-plclab-presets"{{#presetschecked}} checked{{/presetschecked}}>
+        <label class="form-check-label" for="tiny-plclab-presets">{{presetslabel}}</label>
     </div>
     <div class="tiny-plclab-builder-mount" role="region" aria-label="{{workspacearia}}"></div>
 </div>

@@ -36,5 +36,6 @@ $string['pluginname'] = 'PLCLab за TinyMCE';
 $string['privacy:metadata'] = 'Додатак Tiny PLCLab не чува никакве личне податке.';
 $string['programtoolarge'] = 'JSON програма прелази највећу дозвољену величину ({$a} KB).';
 $string['readonly'] = 'Закључај измену програма за ученике (могу само да мењају улазе)';
+$string['showpresetslabel'] = 'Прикажи ученицима мени са готовим вежбама';
 $string['update'] = 'Ажурирај програм';
 $string['workspacearia'] = 'Радна површина PLCLab алата за писање програма';

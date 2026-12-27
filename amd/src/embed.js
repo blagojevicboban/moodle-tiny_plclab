@@ -57,6 +57,7 @@ function isProgram(program) {
  * @param {Object} [options]
  * @param {boolean} [options.readOnly=false] students can only operate the switches
  * @param {boolean} [options.analyzer=true] show the monitor and the timing diagram
+ * @param {boolean} [options.showPresets=false] show the exercise menu to students
  * @param {string} [options.placeholderText=''] localised placeholder text
  * @param {number} [options.maxBytes=MAX_PROGRAM_BYTES]
  * @returns {{ok: boolean, html?: string, error?: string, sizeBytes?: number}}
@@ -73,9 +74,10 @@ export function buildEmbedHtml(program, options = {}) {
     }
     const mode = options.readOnly ? 'readonly' : 'sandbox';
     const analyzer = options.analyzer === false ? '0' : '1';
+    const presets = options.showPresets ? '1' : '0';
     const label = escapeHtmlAttr(options.placeholderText || `PLCLab (${program.rungs.length})`);
     const html = `<div class="plclab-embed" data-plclab="1" data-mode="${mode}" data-analyzer="${analyzer}"`
-        + ` data-program="${escapeHtmlAttr(serialized)}"><p>${label}</p></div>`;
+        + ` data-presets="${presets}" data-program="${escapeHtmlAttr(serialized)}"><p>${label}</p></div>`;
     return {ok: true, html, sizeBytes};
 }
 
@@ -85,18 +87,20 @@ export function buildEmbedHtml(program, options = {}) {
  * @param {string|null} rawProgram value of data-program
  * @param {string|null} rawMode value of data-mode
  * @param {string|null} rawAnalyzer value of data-analyzer
- * @returns {{program: (Object|null), readOnly: boolean, analyzer: boolean}}
+ * @param {string|null} [rawPresets=null] value of data-presets
+ * @returns {{program: (Object|null), readOnly: boolean, analyzer: boolean, showPresets: boolean}}
  */
-export function parseEmbedAttributes(rawProgram, rawMode, rawAnalyzer = null) {
+export function parseEmbedAttributes(rawProgram, rawMode, rawAnalyzer = null, rawPresets = null) {
     const readOnly = rawMode === 'readonly';
     const analyzer = rawAnalyzer !== '0';
+    const showPresets = rawPresets === '1';
     if (!rawProgram || typeof rawProgram !== 'string') {
-        return {program: null, readOnly, analyzer};
+        return {program: null, readOnly, analyzer, showPresets};
     }
     try {
         const parsed = JSON.parse(rawProgram);
-        return {program: isProgram(parsed) ? parsed : null, readOnly, analyzer};
+        return {program: isProgram(parsed) ? parsed : null, readOnly, analyzer, showPresets};
     } catch (e) {
-        return {program: null, readOnly, analyzer};
+        return {program: null, readOnly, analyzer, showPresets};
     }
 }

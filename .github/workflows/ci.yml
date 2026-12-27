@@ -13,10 +13,7 @@ jobs:
       - name: Run tiny_plclab embed builder tests
         run: node --test tests/*.test.mjs
 
-  # Needs filter_plclab, which is private until the first release: set the repository variable
-  # PLCLAB_MOODLE_CI to true when the filter repository is public.
   test:
-    if: ${{ vars.PLCLAB_MOODLE_CI == 'true' }}
     runs-on: ubuntu-24.04
 
     services:

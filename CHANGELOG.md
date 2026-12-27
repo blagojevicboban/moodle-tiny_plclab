@@ -1,5 +1,10 @@
 # Changelog
 
+## 1.1.0 - 2026-12-27
+- Added an option to show or hide the built-in exercise menu (`data-presets`) in the insert/edit dialog.
+- Lazy-loads `filter_plclab/ui/workspace-lazy` only when the TinyMCE dialog is opened.
+- Enabled unconditional Moodle Plugin CI on pull requests and forks.
+
 ## 1.0.1 - 2026-12-27
 - Fixed: the toolbar button and the menu item show the PLCLab ladder icon instead of the LogicLab icon.
 
