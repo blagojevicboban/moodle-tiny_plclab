@@ -1,5 +1,8 @@
 # Changelog
 
+## 1.0.1 - 2026-12-27
+- Fixed: the toolbar button and the menu item show the PLCLab ladder icon instead of the LogicLab icon.
+
 ## 1.0.0 - 2026-12-09 (stable)
 - First stable release of Tiny PLCLab (`MATURITY_STABLE`, requires `filter_plclab` 1.0.0).
 - Inserts and edits all 38 PLCLab presets and custom programs including process scenes, hardware wiring boards, HMI

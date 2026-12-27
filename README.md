@@ -7,7 +7,7 @@ in a modal dialog so teachers can pick any of the 38 built-in exercises (ladder 
 arithmetic, process scenes, hardware wiring, HMI panels, troubleshooting) or write a custom program and embed it into
 pages, books, lessons and quiz text. Requires `filter_plclab`.
 
-**Release:** `1.0.0` (stable, Moodle 4.5 to 5.3).
+**Release:** `1.0.1` (stable, Moodle 4.5 to 5.3).
 
 License: GNU GPL v3 or later.
 
